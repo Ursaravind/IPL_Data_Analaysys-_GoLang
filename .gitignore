@@ -1,0 +1,31 @@
+
+---
+
+## 🗂️ .gitignore
+
+```gitignore
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+
+# Go build artifacts
+*.out
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated plots
+plots/*.png
+
+# Data files (optional, if large)
+data/*.csv
